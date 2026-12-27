@@ -1,0 +1,7 @@
+A distance cutoff for sphere packings on the period-six grid in dimension 16
+Timothy McGirl · 27 December 2026
+
+This is an AI-assisted preprint. Tempest supplied the grid problem, an earlier bound, the 32 auxiliary centers and the 6-frame construction. Codex developed the pairing argument, the integer certificates and their Lean verification.
+
+The external Lean, Lake and Mathlib dependencies are obtained separately
+under their respective licenses. Their authors do not endorse this work.

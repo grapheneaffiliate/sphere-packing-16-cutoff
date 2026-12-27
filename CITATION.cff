@@ -1,0 +1,40 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite the preprint and identify the version of the proof you used.",
+  "type": "software",
+  "title": "A distance cutoff for sphere packings on the period-six grid in dimension 16",
+  "authors": [
+    {
+      "family-names": "McGirl",
+      "given-names": "Timothy"
+    }
+  ],
+  "version": "1.0.0",
+  "date-released": "2026-12-27",
+  "repository-code": "https://github.com/grapheneaffiliate/sphere-packing-16-cutoff",
+  "url": "https://github.com/grapheneaffiliate/sphere-packing-16-cutoff",
+  "license-url": "https://github.com/grapheneaffiliate/sphere-packing-16-cutoff/blob/main/LICENSE",
+  "abstract": "We determine the maximum size of a set on the sixteen-dimensional grid modulo six when the allowed wrapped squared distances between distinct points are 24, 36, odd integers from 27 onward and all integers at least 47. The maximum is 104,976. Pairing by a translation of order two reduces the key estimate to a sum over pairs of unpaired points. Two integer certificates give the upper bound. A matching construction yields the maximum occupied density for the associated periodic packings.",
+  "keywords": [
+    "sphere packing",
+    "dimension 16",
+    "distance sets",
+    "periodic packing",
+    "finite Fourier analysis",
+    "Lean 4"
+  ],
+  "preferred-citation": {
+    "type": "unpublished",
+    "title": "A distance cutoff for sphere packings on the period-six grid in dimension 16",
+    "authors": [
+      {
+        "family-names": "McGirl",
+        "given-names": "Timothy"
+      }
+    ],
+    "year": 2026,
+    "url": "https://github.com/grapheneaffiliate/sphere-packing-16-cutoff",
+    "version": "1.0.0",
+    "date-released": "2026-12-27"
+  }
+}

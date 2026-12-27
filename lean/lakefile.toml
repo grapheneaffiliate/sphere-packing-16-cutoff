@@ -1,0 +1,53 @@
+name = "PeriodSixCutoff"
+defaultTargets = ["PhaseSix"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "PhaseSix"
+defaultFacets = ["elabArts"]
+allowNonModules = true
+roots = [
+  "Remove",
+  "Balance",
+  "Drop",
+  "Prices",
+  "SixGrid",
+  "Torus",
+  "SignedDigit",
+  "GramSix",
+  "Expansion",
+  "OrbitSix",
+  "SmallBalls",
+  "TableSix",
+  "ScanSix",
+  "Transfer",
+  "ValuesSix",
+  "FirstRow",
+  "OtherRows",
+  "LimitSix",
+  "FrameData",
+  "VectorSix",
+  "WeightSix",
+  "EncodeSix",
+  "SharpGrid",
+  "BallWindow",
+  "CountMotif",
+  "VolumeCover",
+  "VolumeMotif",
+  "PeriodSix",
+  "LiftSix",
+  "PeriodicSix",
+  "GridClass",
+  "MaskSix",
+  "ShellSix",
+  "DataOdd",
+  "HeadOdd",
+  "TailOdd",
+  "LimitOdd",
+  "AllSix",
+  "EuclidOdd"
+]
