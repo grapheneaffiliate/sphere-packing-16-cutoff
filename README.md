@@ -2,6 +2,8 @@
 
 **Timothy McGirl** · 27 December 2026 · Preprint 1.0.0 · Lean 4.37.1
 
+[Paper (PDF)](https://zenodo.org/records/25693048/files/sphere-packing-16-cutoff-v1.0.0.pdf?download=1) · [Source (ZIP)](https://zenodo.org/records/25693048/files/sphere-packing-16-cutoff-v1.0.0.zip?download=1) · [Zenodo record](https://doi.org/10.5281/zenodo.25693048) · [GitHub release](https://github.com/grapheneaffiliate/sphere-packing-16-cutoff/releases/tag/v1.0.0)
+
 [Read the proof](PROOF.md) · [Formal statements](THEOREMS.md) · [Reproduce the result](#verification) · [Citation](CITATION.cff)
 
 **The largest set has 104,976 points** when the squared distances below are imposed on the grid. This corresponds to a maximum occupied fraction of $\pi^8/(16\cdot8!)$ for its periodic lift.
@@ -51,6 +53,6 @@ Use Linux, Python 3.10 or later, Git, the [pinned Lean toolchain](lean/lean-tool
 
 This theorem leaves the maximum density of arbitrary packings in dimension 16 open. It makes no uniqueness claim. The [theorem guide](THEOREMS.md) lists the hypotheses, the endpoints and the trust assumptions.
 
-Timothy McGirl. *A distance cutoff for sphere packings on the period-six grid in dimension 16*. Version 1.0.0, 2026. [Source](https://github.com/grapheneaffiliate/sphere-packing-16-cutoff).
+Timothy McGirl. *A distance cutoff for sphere packings on the period-six grid in dimension 16*. Version 1.0.0, 2026. [doi.org/10.5281/zenodo.25693048](https://doi.org/10.5281/zenodo.25693048).
 
 AI-assisted preprint. See [NOTICE](NOTICE) for contributions. All rights reserved in original material to the extent protected by law. See [LICENSE](LICENSE).
